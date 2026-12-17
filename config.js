@@ -1,5 +1,6 @@
-// مقادیر پروژه Supabase را اینجا وارد کن. کلید anon برای مرورگر طراحی شده و قابل انتشار است.
+// تنظیمات اتصال سامانهٔ سفر به جنگل کسرها
+// این کلید عمومی (publishable) است و برای استفاده در مرورگر طراحی شده است.
 window.FRACTIONS_CONFIG = {
-  supabaseUrl: 'https://YOUR_PROJECT_REF.supabase.co',
-  supabaseAnonKey: 'YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY'
+  supabaseUrl: 'https://nmgmhulebyelejuyvgii.supabase.co',
+  supabaseAnonKey: 'sb_publishable_HDgyMk3BDqvt2SMNcphYNg_w6wzRP1n'
 };
